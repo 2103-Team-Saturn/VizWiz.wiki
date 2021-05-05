@@ -7,6 +7,9 @@ Your users should be able to:
 * Select the appropriate rows and columns to visualize
 * Create a bar or line chart based on the data
 
+# Proof of Concept Statement 
+* Have the site deployed and have the ability to upload files and convert them to JSON before saving them in the database. 
+
 # Stretch Goals
 Users can:
 * manipulate the graphs they make.
